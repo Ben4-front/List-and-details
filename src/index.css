@@ -1,0 +1,100 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  margin: 0;
+  padding: 0;
+}
+
+.app-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.center-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+.spinner {
+  width: 500px;
+  height: 500px;
+  object-fit: contain;
+  display: block;
+  animation: spin 1s linear infinite;
+}
+
+.error-container {
+  background-color: #ffeaea;
+  border: 1px solid #ffcaca;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.error-message {
+  color: #d8000c;
+  margin-bottom: 15px;
+}
+
+.retry-btn {
+  background-color: #ff4d4f;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.retry-btn:hover {
+  background-color: #d9363e;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.service-item {
+  border-bottom: 1px solid #eee;
+}
+
+.service-item a {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 10px;
+  text-decoration: none;
+  color: #333;
+  transition: background 0.2s;
+}
+
+.service-item a:hover {
+  background: #fafafa;
+}
+
+.service-price {
+  font-weight: bold;
+}
+
+.details-card {
+  padding: 20px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.back-link {
+  display: inline-block;
+  margin-top: 10px;
+  text-decoration: none;
+  color: #0066cc;
+}
